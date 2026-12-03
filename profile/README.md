@@ -54,6 +54,11 @@ Follow along in [the issues](https://github.com/quiescent-app/quiescent/issues).
   <a href="https://github.com/nguyentienTCU"><img src="https://github.com/nguyentienTCU.png?size=96" width="48" alt="nguyentienTCU" /></a>
   <a href="https://github.com/JamesChau016"><img src="https://github.com/JamesChau016.png?size=96" width="48" alt="JamesChau016" /></a>
   <a href="https://github.com/Khoadoanduy"><img src="https://github.com/Khoadoanduy.png?size=96" width="48" alt="Khoadoanduy" /></a>
+  <a href="https://github.com/QuangMinhDinh-2007"><img src="https://github.com/QuangMinhDinh-2007.png?size=96" width="48" alt="QuangMinhDinh-2007" /></a>
+  <a href="https://github.com/dtran25-code"><img src="https://github.com/dtran25-code.png?size=96" width="48" alt="dtran25-code" /></a>
+  <a href="https://github.com/jacklvd"><img src="https://github.com/jacklvd.png?size=96" width="48" alt="jacklvd" /></a>
+  <a href="https://github.com/leahnunguyen"><img src="https://github.com/leahnunguyen.png?size=96" width="48" alt="leahnunguyen" /></a>
+  <a href="https://github.com/tammai1610"><img src="https://github.com/tammai1610.png?size=96" width="48" alt="tammai1610" /></a>
   <a href="https://github.com/MarkPhamm"><img src="https://github.com/MarkPhamm.png?size=96" width="48" alt="MarkPhamm" /></a>
 </p>
 
