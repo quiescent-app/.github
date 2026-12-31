@@ -5,7 +5,7 @@ README.
 
 ## From issue to merge
 
-1. Pick an open issue and comment on it, so that two people do not do the same work. No issue for your idea?
+1. Pick an open issue and assign yourself, so that two people do not do the same work. No issue for your idea?
    Open one first and say what you want to change and why.
 2. Create a branch from `dev` in the app repo, and from `main` in the others. Your pull request goes back into
    the same branch.
@@ -15,6 +15,13 @@ README.
 6. Ask a teammate for a review. Merge once it is approved and the checks pass.
 
 Stuck for more than half an hour? Ask in the issue or on Slack. Say what you tried and paste the error.
+
+## Data repos
+
+New to quiescent-data-pipelines, quiescent-dbt or quiescent-dashboard? Read
+[how the three fit together](https://github.com/quiescent-app/quiescent-dbt/blob/main/docs/how-the-repos-fit-together.md)
+first. Their free tasks are on the [Data Task Board](https://github.com/orgs/quiescent-app/projects/3), which
+only team members can open.
 
 ## Names
 
