@@ -7,7 +7,8 @@ README.
 
 1. Pick an open issue and comment on it, so that two people do not do the same work. No issue for your idea?
    Open one first and say what you want to change and why.
-2. Create a branch from `main`.
+2. Create a branch from `dev` in the app repo, and from `main` in the others. Your pull request goes back into
+   the same branch.
 3. Make the change, with a test if behaviour changes.
 4. Run the repo's checks. `make help` lists them in the data repos.
 5. Open a pull request and fill in the template. Link the issue with `Closes #12`.
