@@ -12,6 +12,8 @@ README.
 3. Make the change, with a test if behaviour changes.
 4. Run the repo's checks. `make help` lists them in the data repos.
 5. Open a pull request and fill in the template. Link the issue with `Closes #12`.
+   In the app repo, close the issue yourself after the merge: GitHub ignores `Closes` on pull requests into
+   `dev`.
 6. Ask a teammate for a review. Merge once it is approved and the checks pass.
 
 Stuck for more than half an hour? Ask in the issue or on Slack. Say what you tried and paste the error.
